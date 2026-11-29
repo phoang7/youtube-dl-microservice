@@ -1,2 +1,2 @@
-pytubefix==11.3.0
+pytubefix==11.4.0
 flask
